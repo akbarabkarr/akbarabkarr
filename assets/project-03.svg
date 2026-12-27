@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380" role="img" aria-labelledby="title17 desc18">
+  <title id="title19">Project 03 - MONITORINGTEMPERATUREAPP</title>
+  <desc id="desc20">Project card 03: MONITORINGTEMPERATUREAPP. Android + IoT. Android dashboard for DHT11 temperature and humidity data from an ESP8266, synced via Firebase. Repository: github.com/akbarabkarr/MonitoringTemperatureApp.</desc>
+  <rect x="0" y="0" width="1000" height="380" fill="#3155FF"/>
+  <rect x="2" y="2" width="996" height="376" fill="none" stroke="#111111" stroke-width="4"/>
+  <text x="32" y="50" font-family="Courier New, Courier, monospace" font-size="18" fill="#F5F2E8" font-weight="700" letter-spacing="2">PROJECT</text>
+  <text x="36" y="190" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="140" fill="#F9ED32" font-weight="900" letter-spacing="-3">03</text>
+  <text x="28" y="182" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="140" fill="#111111" font-weight="900" letter-spacing="-3">03</text>
+  <rect x="38" y="220" width="172" height="44" fill="#F9ED32"/>
+  <rect x="32" y="214" width="172" height="44" fill="#B6F36B" stroke="#111111" stroke-width="4"/>
+  <text x="118.0" y="243" font-family="Courier New, Courier, monospace" font-size="18" fill="#111111" font-weight="700" text-anchor="middle">ANDROID + IoT</text>
+  <text x="250" y="100" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="62" fill="#F5F2E8" font-weight="900" letter-spacing="-0.5">MONITORING</text>
+  <text x="250" y="166" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="62" fill="#F9ED32" font-weight="900" letter-spacing="-0.8">TEMPERATURE APP</text>
+  <text x="250" y="218" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#F5F2E8" font-weight="700">Android dashboard for DHT11 temperature and</text>
+  <text x="250" y="252" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#F5F2E8" font-weight="700">humidity data from an ESP8266, synced via Firebase.</text>
+  <rect x="258" y="296" width="580" height="50" fill="#FF70A6"/>
+  <rect x="250" y="288" width="580" height="50" fill="#B6F36B" stroke="#111111" stroke-width="4"/>
+  <text x="268" y="320" font-family="Courier New, Courier, monospace" font-size="17" fill="#111111" font-weight="700">GITHUB.COM/AKBARABKARR/MONITORINGTEMPERATUREAPP</text>
+  <path d="M779 322 L797 304 M785.8 304 H797 V310.8" fill="none" stroke="#111111" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter"/>
+  <circle cx="927" cy="93" r="32" fill="#111111"/>
+  <circle cx="920" cy="86" r="32" fill="#FF70A6" stroke="#111111" stroke-width="4"/>
+  <path d="M920 74 V98 M908 86 H932" fill="none" stroke="#111111" stroke-width="5" stroke-linecap="square"/>
+  <circle cx="916" cy="318" r="34" fill="#FF70A6"/>
+  <circle cx="909" cy="310" r="34" fill="#F9ED32" stroke="#111111" stroke-width="4"/>
+  <path d="M896 323 L922 297 M905.9 297 H922 V306.9" fill="none" stroke="#111111" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter"/>
+</svg>

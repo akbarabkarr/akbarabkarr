@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="92" viewBox="0 0 470 92" role="img" aria-labelledby="title25 desc26">
+  <title id="title27">EMAIL contact button</title>
+  <desc id="desc28">EMAIL: akbarmaulana1724@gmail.com</desc>
+  <rect x="11" y="11" width="454" height="76" fill="#FF70A6"/>
+  <rect x="4" y="4" width="454" height="76" fill="#3155FF" stroke="#111111" stroke-width="4"/>
+  <text x="24" y="36" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="25" fill="#F5F2E8" font-weight="900" letter-spacing="0.4">EMAIL</text>
+  <text x="24" y="63" font-family="Courier New, Courier, monospace" font-size="18" fill="#F5F2E8" font-weight="700">akbarmaulana1724@gmail.com</text>
+  <path d="M411 53 L433 31 M419.4 31 H433 V39.4" fill="none" stroke="#F5F2E8" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter"/>
+</svg>

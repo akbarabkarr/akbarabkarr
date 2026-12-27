@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480" role="img" aria-labelledby="title1 desc2">
+  <title id="title3">Akbar Maulana - Informatics Engineering Student and Developer</title>
+  <desc id="desc4">Neo-Brutalist poster header. AKBAR MAULANA. Informatics Engineering student and developer. Tagline: I build for the browser, the phone, and the physical world. Areas: [WEB], [ANDROID], [IoT].</desc>
+  <rect x="0" y="0" width="1000" height="480" fill="#F5F2E8"/>
+  <rect x="0" y="0" width="1000" height="52" fill="#111111"/>
+  <rect x="32" y="21" width="10" height="10" fill="#F9ED32"/>
+  <text x="54" y="33" font-family="Courier New, Courier, monospace" font-size="17" fill="#F5F2E8" font-weight="700" letter-spacing="2">AKBAR MAULANA / PROFILE 01</text>
+  <text x="968" y="33" font-family="Courier New, Courier, monospace" font-size="17" fill="#F5F2E8" font-weight="700" text-anchor="end" letter-spacing="2">INFORMATICS ENGINEERING / UNIVAL</text>
+  <circle cx="884" cy="207" r="74" fill="#111111"/>
+  <circle cx="876" cy="198" r="74" fill="#FF70A6" stroke="#111111" stroke-width="5"/>
+  <rect x="772" y="90" width="64" height="64" fill="#111111" transform="rotate(12 804 122)"/>
+  <rect x="766" y="84" width="64" height="64" fill="#3155FF" stroke="#111111" stroke-width="5" transform="rotate(12 798 116)"/>
+  <rect x="822" y="266" width="102" height="40" fill="#111111" transform="rotate(-7 873 286)"/>
+  <rect x="816" y="260" width="102" height="40" fill="#F9ED32" stroke="#111111" stroke-width="5" transform="rotate(-7 867 280)"/>
+  <path d="M938 64 V92 M924 78 H952" fill="none" stroke="#111111" stroke-width="7" stroke-linecap="square"/>
+  <circle cx="773" cy="279" r="10" fill="#B6F36B" stroke="#111111" stroke-width="4"/>
+  <text x="32" y="168" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="140" fill="#111111" font-weight="900" letter-spacing="-2">AKBAR</text>
+  <text x="32" y="284" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="126" fill="#3155FF" font-weight="900" letter-spacing="-1">MAULANA</text>
+  <rect x="32" y="314" width="936" height="52" fill="#111111"/>
+  <text x="50" y="348" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="25" fill="#F5F2E8" font-weight="900" letter-spacing="0.2">INFORMATICS ENGINEERING STUDENT / DEVELOPER</text>
+  <rect x="904" y="314" width="64" height="52" fill="#F9ED32"/>
+  <line x1="904" y1="314" x2="904" y2="366" stroke="#111111" stroke-width="4"/>
+  <path d="M922 350 L942 328 M926 328 H942 V344" fill="none" stroke="#111111" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter"/>
+  <text x="32" y="408" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#111111" font-weight="700">I build for the browser, the phone,</text>
+  <text x="32" y="446" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#111111" font-weight="700">and the physical world.</text>
+  <rect x="649" y="401" width="86" height="42" fill="#111111"/>
+  <rect x="644" y="396" width="86" height="42" fill="#F9ED32" stroke="#111111" stroke-width="4"/>
+  <text x="687.0" y="425" font-family="Courier New, Courier, monospace" font-size="22" fill="#111111" font-weight="700" text-anchor="middle">[WEB]</text>
+  <rect x="743" y="401" width="140" height="42" fill="#111111"/>
+  <rect x="738" y="396" width="140" height="42" fill="#FF70A6" stroke="#111111" stroke-width="4"/>
+  <text x="808.0" y="425" font-family="Courier New, Courier, monospace" font-size="22" fill="#111111" font-weight="700" text-anchor="middle">[ANDROID]</text>
+  <rect x="891" y="401" width="82" height="42" fill="#111111"/>
+  <rect x="886" y="396" width="82" height="42" fill="#B6F36B" stroke="#111111" stroke-width="4"/>
+  <text x="927.0" y="425" font-family="Courier New, Courier, monospace" font-size="22" fill="#111111" font-weight="700" text-anchor="middle">[IoT]</text>
+</svg>

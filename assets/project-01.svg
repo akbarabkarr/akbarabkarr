@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380" role="img" aria-labelledby="title9 desc10">
+  <title id="title11">Project 01 - KONTERKU</title>
+  <desc id="desc12">Project card 01: KONTERKU. Android / Java. Sales and store operations app with checkout, payments, cash flow, stock, and receivables. Repository: github.com/akbarabkarr/KonterKu.</desc>
+  <rect x="0" y="0" width="1000" height="380" fill="#F9ED32"/>
+  <rect x="2" y="2" width="996" height="376" fill="none" stroke="#111111" stroke-width="4"/>
+  <text x="32" y="50" font-family="Courier New, Courier, monospace" font-size="18" fill="#111111" font-weight="700" letter-spacing="2">PROJECT</text>
+  <text x="36" y="190" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="140" fill="#3155FF" font-weight="900" letter-spacing="-3">01</text>
+  <text x="28" y="182" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="140" fill="#111111" font-weight="900" letter-spacing="-3">01</text>
+  <rect x="38" y="220" width="172" height="44" fill="#3155FF"/>
+  <rect x="32" y="214" width="172" height="44" fill="#111111" stroke="#111111" stroke-width="4"/>
+  <text x="118.0" y="243" font-family="Courier New, Courier, monospace" font-size="18" fill="#F5F2E8" font-weight="700" text-anchor="middle">ANDROID / JAVA</text>
+  <text x="250" y="116" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="86" fill="#111111" font-weight="900" letter-spacing="-1.5">KONTERKU</text>
+  <line x1="250" y1="140" x2="966" y2="140" stroke="#111111" stroke-width="4"/>
+  <text x="250" y="190" font-family="Arial, Helvetica, sans-serif" font-size="29" fill="#111111" font-weight="700">Sales and store operations app with checkout,</text>
+  <text x="250" y="226" font-family="Arial, Helvetica, sans-serif" font-size="29" fill="#111111" font-weight="700">payments, cash flow, stock, and receivables.</text>
+  <rect x="258" y="286" width="456" height="50" fill="#3155FF"/>
+  <rect x="250" y="278" width="456" height="50" fill="#111111" stroke="#111111" stroke-width="4"/>
+  <text x="268" y="310" font-family="Courier New, Courier, monospace" font-size="19" fill="#F5F2E8" font-weight="700">GITHUB.COM/AKBARABKARR/KONTERKU</text>
+  <path d="M655 312 L673 294 M661.8 294 H673 V300.8" fill="none" stroke="#F9ED32" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter"/>
+  <rect x="909" y="61" width="56" height="56" fill="#FF70A6"/>
+  <rect x="902" y="54" width="56" height="56" fill="#3155FF" stroke="#111111" stroke-width="4"/>
+  <circle cx="909" cy="307" r="42" fill="#111111"/>
+  <circle cx="902" cy="300" r="42" fill="#FF70A6" stroke="#111111" stroke-width="4"/>
+  <path d="M886 316 L918 284 M898.2 284 H918 V296.2" fill="none" stroke="#111111" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+</svg>

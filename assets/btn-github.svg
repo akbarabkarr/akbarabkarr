@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="92" viewBox="0 0 330 92" role="img" aria-labelledby="title21 desc22">
+  <title id="title23">GITHUB contact button</title>
+  <desc id="desc24">GITHUB: @AKBARABKARR</desc>
+  <rect x="11" y="11" width="314" height="76" fill="#3155FF"/>
+  <rect x="4" y="4" width="314" height="76" fill="#FF70A6" stroke="#111111" stroke-width="4"/>
+  <text x="24" y="36" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="25" fill="#111111" font-weight="900" letter-spacing="0.4">GITHUB</text>
+  <text x="24" y="63" font-family="Courier New, Courier, monospace" font-size="18" fill="#111111" font-weight="700">@AKBARABKARR</text>
+  <path d="M271 53 L293 31 M279.4 31 H293 V39.4" fill="none" stroke="#111111" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter"/>
+</svg>
